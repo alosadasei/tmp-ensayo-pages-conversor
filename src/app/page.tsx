@@ -1,6 +1,7 @@
 import Conversor from "@/components/Conversor";
+import { fechaActualizacion } from "@/lib/actualizado";
 
-export default function Home() {
+export default async function Home() {
   return (
     <main className="contenedor">
       <header>
@@ -8,6 +9,7 @@ export default function Home() {
         <p>Longitud, peso, temperatura y volumen.</p>
       </header>
       <Conversor />
+      <footer>Actualizado: {await fechaActualizacion()}</footer>
     </main>
   );
 }
